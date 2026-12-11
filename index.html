@@ -1,46 +1,141 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bunniki</title>
-  <style>
-    :root { color-scheme: light; --bg:#f7f0e8; --paper:#fffdf8; --text:#241914; --muted:#715f52; --line:#eadccf; --accent:#a4552f; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Apple SD Gothic Neo", "Helvetica Neue", sans-serif; background: linear-gradient(180deg, #fff7ed 0%, var(--bg) 100%); color: var(--text); }
-    main { max-width: 920px; margin: 0 auto; padding: 48px 20px 72px; }
-    article { background: var(--paper); border: 1px solid var(--line); border-radius: 24px; padding: 32px; box-shadow: 0 18px 54px rgba(83, 45, 20, .09); }
-    h1 { margin: 0 0 10px; font-size: clamp(2.1rem, 5vw, 3rem); }
-    h2 { margin: 32px 0 12px; font-size: 1.18rem; }
-    p, li { line-height: 1.78; }
-    a { color: var(--accent); font-weight: 700; text-decoration: none; }
-    .nav { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 26px; }
-    .badge { display: inline-block; margin-bottom: 16px; padding: 6px 11px; border-radius: 999px; background: #f3e3d3; color: #714326; font-size: .86rem; font-weight: 700; }
-    .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 22px; }
-    .card { border: 1px solid var(--line); border-radius: 18px; padding: 18px; background: #fffaf2; }
-    footer { margin-top: 32px; color: var(--muted); font-size: .95rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Bunniki — LLM Powered Wiki System</title>
+<meta name="description" content="Organize selected documents and source folders into a structured Markdown wiki for browsing, questions, and translation.">
+<link rel="icon" href="assets/img/icon-64.webp">
+<link rel="stylesheet" href="assets/kit.css?v=3">
+<link rel="stylesheet" href="assets/theme.css?v=3">
+<script src="assets/site.js?v=3"></script>
+<script src="assets/kit.js?v=3"></script>
 </head>
-<body>
-  <main>
-    <article>
-      <div class="badge">Bunniki</div>
-      <nav class="nav" aria-label="Document links">
-        <a href="/Bunniki/support.html">Support / 지원</a>
-        <a href="/Bunniki/privacy.html">Privacy Policy / 개인정보처리방침</a>
-        <a href="/app-ads.txt">app-ads.txt</a>
-      </nav>
-      <h1>Bunniki</h1>
-      <p>LLM Powered Wiki System for iPadOS.</p>
-      <p>Bunniki helps users turn selected local documents and folders into a navigable wiki workspace. It keeps original source files read-only and stores generated wiki output separately.</p>
-      <p lang="ko">Bunniki는 사용자가 선택한 로컬 문서와 폴더를 탐색 가능한 위키 작업공간으로 정리하는 iPadOS 앱입니다. 원본 소스 파일은 읽기 전용으로 유지하고 생성된 위키 결과물은 별도로 저장합니다.</p>
-      <div class="grid">
-        <section class="card"><h2>Support</h2><p><a href="/Bunniki/support.html">Open Support</a></p></section>
-        <section class="card"><h2>Privacy</h2><p><a href="/Bunniki/privacy.html">Open Privacy Policy</a></p></section>
-        <section class="card"><h2>Advertising</h2><p><a href="/app-ads.txt">View app-ads.txt</a></p></section>
-      </div>
-      <footer>Bunniki by Facta_Leopard</footer>
-    </article>
-  </main>
+<body data-page="home">
+<div id="lg-nav"></div>
+<main id="top">
+<div data-l="en">
+<section class="app-hero"><div class="wrap">
+<img class="app-icon" src="assets/img/icon.webp" alt="" width="128" height="128">
+<h1 class="h-hero">Bunniki</h1>
+<p class="lead">Organize selected documents and source folders into a structured Markdown wiki for browsing, questions, and translation.</p>
+<div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunniki/id6763970447">Download on the App Store</a><a class="gbtn" href="support.html">Support</a></div>
+<p class="plat">iPad · English · 한국어 · 日本語 · Español · Deutsch · Français</p>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">Your documents, as a wiki.</h2>
+<p class="sec-sub">LLM Powered Wiki System for iPadOS. Bunniki turns the local documents and folders you select into a navigable wiki workspace.</p>
+<div class="gcard feat"><div><h3>Build a wiki from your sources</h3><p>Pick local documents and folders. Bunniki generates a wiki you can browse, with indexes and run history kept alongside.</p></div><div><h3>Originals stay untouched</h3><p>Source files stay read-only and unselected locations are never scanned. Generated wiki output is stored separately, in the output library you choose.</p></div><div><h3>Ask your wiki</h3><p>Ask questions answered from your wiki’s context, or switch to Chatbot Mode to answer without searching the local wiki.</p></div><div><h3>Wikis in more languages</h3><p>Create multilingual wikis, or translate an existing wiki into another language.</p></div><div><h3>Choose your Provider</h3><p>Use Apple Foundation Models on device when available, or connect OpenAI API, Codex OAuth or an OpenAI-compatible endpoint. Bunniki asks for consent before using a network Provider.</p></div><div><h3>Refresh and read</h3><p>Refresh a wiki when you need to, and read it in the web wiki view.</p></div></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">At a glance.</h2>
+<p class="sec-sub">What Bunniki needs and where your data lives.</p>
+<div class="gcard facts"><div class="row"><strong>Device</strong><span>iPad</span></div><div class="row"><strong>App languages</strong><span>English, Korean, Japanese, Spanish, German, French</span></div><div class="row"><strong>AI Providers</strong><span>Apple Foundation Models (on device), OpenAI API, Codex OAuth, OpenAI-compatible endpoint</span></div><div class="row"><strong>Your files</strong><span>Read-only; output stored in the library you choose</span></div><div class="row"><strong>Credentials</strong><span>Encrypted on device (Apple CryptoKit, AES-GCM)</span></div><div class="row"><strong>Ads</strong><span>The iPadOS version may show ads (Google Mobile Ads SDK)</span></div></div>
+<p class="sec-more"><a class="lnk" href="privacy.html">Read the privacy policy</a></p>
+</div></section>
+</div>
+<div data-l="ko">
+<section class="app-hero"><div class="wrap">
+<img class="app-icon" src="assets/img/icon.webp" alt="" width="128" height="128">
+<h1 class="h-hero">Bunniki</h1>
+<p class="lead">선택한 문서와 소스 폴더를 구조화된 Markdown 위키로 정리하고 탐색·질문·번역합니다.</p>
+<div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunniki/id6763970447">App Store에서 받기</a><a class="gbtn" href="support.html">지원</a></div>
+<p class="plat">iPad · English · 한국어 · 日本語 · Español · Deutsch · Français</p>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">내 문서를 위키로.</h2>
+<p class="sec-sub">iPadOS용 LLM 기반 위키 시스템. Bunniki는 사용자가 선택한 로컬 문서와 폴더를 탐색 가능한 위키 작업공간으로 정리합니다.</p>
+<div class="gcard feat"><div><h3>소스에서 위키 만들기</h3><p>로컬 문서와 폴더를 고르면 Bunniki가 탐색할 수 있는 위키를 생성하고, 인덱스와 실행 기록을 함께 남깁니다.</p></div><div><h3>원본은 그대로</h3><p>원본 소스 파일은 읽기 전용으로 유지하고, 선택하지 않은 위치는 탐색하지 않습니다. 생성된 위키는 사용자가 고른 출력 라이브러리에 따로 저장합니다.</p></div><div><h3>위키에 질문하기</h3><p>위키 문맥을 바탕으로 질문하거나, 챗봇 모드로 로컬 위키를 검색하지 않고 답을 받을 수 있습니다.</p></div><div><h3>여러 언어의 위키</h3><p>다국어 위키를 만들거나 기존 위키를 다른 언어로 번역합니다.</p></div><div><h3>Provider 선택</h3><p>사용 가능한 경우 기기 안의 Apple Foundation Models를 쓰거나, OpenAI API, Codex OAuth, OpenAI 호환 endpoint를 연결합니다. 네트워크 Provider를 쓰기 전에 동의를 받습니다.</p></div><div><h3>갱신하고 읽기</h3><p>필요할 때 위키를 갱신하고, 웹 위키 보기로 읽습니다.</p></div></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">한눈에 보기.</h2>
+<p class="sec-sub">Bunniki에 필요한 것과 데이터가 있는 곳.</p>
+<div class="gcard facts"><div class="row"><strong>기기</strong><span>iPad</span></div><div class="row"><strong>앱 언어</strong><span>영어, 한국어, 일본어, 스페인어, 독일어, 프랑스어</span></div><div class="row"><strong>AI Provider</strong><span>Apple Foundation Models(기기 안), OpenAI API, Codex OAuth, OpenAI 호환 endpoint</span></div><div class="row"><strong>내 파일</strong><span>읽기 전용. 결과물은 고른 라이브러리에 저장</span></div><div class="row"><strong>인증 정보</strong><span>기기 안에 암호화 저장 (Apple CryptoKit, AES-GCM)</span></div><div class="row"><strong>광고</strong><span>iPadOS 버전은 광고를 표시할 수 있음 (Google Mobile Ads SDK)</span></div></div>
+<p class="sec-more"><a class="lnk" href="privacy.html">개인정보처리방침 보기</a></p>
+</div></section>
+</div>
+<div data-l="ja">
+<section class="app-hero"><div class="wrap">
+<img class="app-icon" src="assets/img/icon.webp" alt="" width="128" height="128">
+<h1 class="h-hero">Bunniki</h1>
+<p class="lead">選択した文書とソースフォルダを構造化されたMarkdown Wikiに整理し、閲覧・質問・翻訳できます。</p>
+<div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunniki/id6763970447">App Storeでダウンロード</a><a class="gbtn" href="support.html">サポート</a></div>
+<p class="plat">iPad · English · 한국어 · 日本語 · Español · Deutsch · Français</p>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">あなたの文書を、Wikiに。</h2>
+<p class="sec-sub">iPadOS 向けの LLM 搭載 Wiki システム。Bunniki は、選択したローカル文書とフォルダを閲覧しやすい Wiki ワークスペースに整理します。</p>
+<div class="gcard feat"><div><h3>ソースから Wiki を作成</h3><p>ローカルの文書とフォルダを選ぶと、Bunniki が閲覧できる Wiki を生成し、インデックスと実行履歴も一緒に保存します。</p></div><div><h3>元のファイルはそのまま</h3><p>元のソースファイルは読み取り専用のままで、選択していない場所はスキャンしません。生成した Wiki は、選んだ出力ライブラリに別に保存します。</p></div><div><h3>Wiki に質問</h3><p>Wiki のコンテキストをもとに質問するか、チャットボットモードでローカル Wiki を検索せずに回答を得られます。</p></div><div><h3>多言語の Wiki</h3><p>多言語 Wiki を作成したり、既存の Wiki を別の言語に翻訳したりできます。</p></div><div><h3>Provider を選べる</h3><p>利用可能な場合はデバイス上の Apple Foundation Models を使い、または OpenAI API、Codex OAuth、OpenAI 互換エンドポイントに接続できます。ネットワーク Provider を使う前に同意を求めます。</p></div><div><h3>更新して読む</h3><p>必要なときに Wiki を更新し、Web Wiki 表示で読めます。</p></div></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">ひと目でわかる。</h2>
+<p class="sec-sub">Bunniki に必要なものと、データの保存場所。</p>
+<div class="gcard facts"><div class="row"><strong>デバイス</strong><span>iPad</span></div><div class="row"><strong>アプリの言語</strong><span>英語、韓国語、日本語、スペイン語、ドイツ語、フランス語</span></div><div class="row"><strong>AI Provider</strong><span>Apple Foundation Models（デバイス上）、OpenAI API、Codex OAuth、OpenAI 互換エンドポイント</span></div><div class="row"><strong>あなたのファイル</strong><span>読み取り専用。出力は選んだライブラリに保存</span></div><div class="row"><strong>認証情報</strong><span>デバイス上で暗号化（Apple CryptoKit、AES-GCM）</span></div><div class="row"><strong>広告</strong><span>iPadOS 版は広告を表示する場合があります（Google Mobile Ads SDK）</span></div></div>
+<p class="sec-more"><a class="lnk" href="privacy.html">プライバシーポリシーを読む</a></p>
+</div></section>
+</div>
+<div data-l="es">
+<section class="app-hero"><div class="wrap">
+<img class="app-icon" src="assets/img/icon.webp" alt="" width="128" height="128">
+<h1 class="h-hero">Bunniki</h1>
+<p class="lead">Organiza los documentos y las carpetas de origen seleccionados en una wiki Markdown estructurada para explorar, hacer preguntas y traducir.</p>
+<div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunniki/id6763970447">Descargar en el App Store</a><a class="gbtn" href="support.html">Soporte</a></div>
+<p class="plat">iPad · English · 한국어 · 日本語 · Español · Deutsch · Français</p>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">Tus documentos, como una wiki.</h2>
+<p class="sec-sub">Sistema wiki con LLM para iPadOS. Bunniki convierte los documentos y carpetas locales que eliges en un espacio de trabajo wiki fácil de recorrer.</p>
+<div class="gcard feat"><div><h3>Crea una wiki con tus fuentes</h3><p>Elige documentos y carpetas locales. Bunniki genera una wiki que puedes explorar, con índices e historial de ejecución.</p></div><div><h3>Los originales no se tocan</h3><p>Los archivos fuente quedan en solo lectura y nunca se examinan ubicaciones no seleccionadas. La wiki generada se guarda aparte, en la biblioteca de salida que elijas.</p></div><div><h3>Pregunta a tu wiki</h3><p>Haz preguntas respondidas con el contexto de tu wiki, o cambia al modo chatbot para responder sin buscar en la wiki local.</p></div><div><h3>Wikis en más idiomas</h3><p>Crea wikis multilingües o traduce una wiki existente a otro idioma.</p></div><div><h3>Elige tu Provider</h3><p>Usa Apple Foundation Models en el dispositivo cuando esté disponible, o conecta OpenAI API, Codex OAuth o un endpoint compatible con OpenAI. Bunniki pide tu consentimiento antes de usar un Provider de red.</p></div><div><h3>Actualiza y lee</h3><p>Actualiza una wiki cuando lo necesites y léela en la vista web de la wiki.</p></div></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">De un vistazo.</h2>
+<p class="sec-sub">Lo que necesita Bunniki y dónde están tus datos.</p>
+<div class="gcard facts"><div class="row"><strong>Dispositivo</strong><span>iPad</span></div><div class="row"><strong>Idiomas de la app</strong><span>inglés, coreano, japonés, español, alemán, francés</span></div><div class="row"><strong>Providers de IA</strong><span>Apple Foundation Models (en el dispositivo), OpenAI API, Codex OAuth, endpoint compatible con OpenAI</span></div><div class="row"><strong>Tus archivos</strong><span>Solo lectura; la salida se guarda en la biblioteca que elijas</span></div><div class="row"><strong>Credenciales</strong><span>Cifradas en el dispositivo (Apple CryptoKit, AES-GCM)</span></div><div class="row"><strong>Anuncios</strong><span>La versión para iPadOS puede mostrar anuncios (Google Mobile Ads SDK)</span></div></div>
+<p class="sec-more"><a class="lnk" href="privacy.html">Leer la política de privacidad</a></p>
+</div></section>
+</div>
+<div data-l="de">
+<section class="app-hero"><div class="wrap">
+<img class="app-icon" src="assets/img/icon.webp" alt="" width="128" height="128">
+<h1 class="h-hero">Bunniki</h1>
+<p class="lead">Ordnet ausgewählte Dokumente und Quellordner in einem strukturierten Markdown-Wiki zum Durchsuchen, Fragen und Übersetzen.</p>
+<div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunniki/id6763970447">Im App Store laden</a><a class="gbtn" href="support.html">Support</a></div>
+<p class="plat">iPad · English · 한국어 · 日本語 · Español · Deutsch · Français</p>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">Ihre Dokumente als Wiki.</h2>
+<p class="sec-sub">LLM-gestütztes Wiki-System für iPadOS. Bunniki macht aus den lokalen Dokumenten und Ordnern, die Sie auswählen, einen übersichtlichen Wiki-Arbeitsbereich.</p>
+<div class="gcard feat"><div><h3>Wiki aus Ihren Quellen</h3><p>Wählen Sie lokale Dokumente und Ordner. Bunniki erstellt daraus ein durchsuchbares Wiki und speichert Indizes und Ausführungsverlauf dazu.</p></div><div><h3>Originale bleiben unberührt</h3><p>Quelldateien bleiben schreibgeschützt, nicht ausgewählte Orte werden nie durchsucht. Das erzeugte Wiki wird getrennt in der Ausgabebibliothek Ihrer Wahl gespeichert.</p></div><div><h3>Fragen Sie Ihr Wiki</h3><p>Stellen Sie Fragen, die aus dem Kontext Ihres Wikis beantwortet werden, oder wechseln Sie in den Chatbot-Modus, der ohne Suche im lokalen Wiki antwortet.</p></div><div><h3>Wikis in mehreren Sprachen</h3><p>Erstellen Sie mehrsprachige Wikis oder übersetzen Sie ein bestehendes Wiki in eine andere Sprache.</p></div><div><h3>Provider frei wählen</h3><p>Nutzen Sie, sofern verfügbar, Apple Foundation Models auf dem Gerät oder verbinden Sie OpenAI API, Codex OAuth oder einen OpenAI-kompatiblen Endpunkt. Vor der Nutzung eines Netzwerk-Providers fragt Bunniki nach Ihrer Einwilligung.</p></div><div><h3>Aktualisieren und lesen</h3><p>Aktualisieren Sie ein Wiki bei Bedarf und lesen Sie es in der Web-Wiki-Ansicht.</p></div></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">Auf einen Blick.</h2>
+<p class="sec-sub">Was Bunniki braucht und wo Ihre Daten liegen.</p>
+<div class="gcard facts"><div class="row"><strong>Gerät</strong><span>iPad</span></div><div class="row"><strong>App-Sprachen</strong><span>Englisch, Koreanisch, Japanisch, Spanisch, Deutsch, Französisch</span></div><div class="row"><strong>KI-Provider</strong><span>Apple Foundation Models (auf dem Gerät), OpenAI API, Codex OAuth, OpenAI-kompatibler Endpunkt</span></div><div class="row"><strong>Ihre Dateien</strong><span>Schreibgeschützt; Ausgabe in der Bibliothek Ihrer Wahl</span></div><div class="row"><strong>Zugangsdaten</strong><span>Auf dem Gerät verschlüsselt (Apple CryptoKit, AES-GCM)</span></div><div class="row"><strong>Werbung</strong><span>Die iPadOS-Version kann Anzeigen zeigen (Google Mobile Ads SDK)</span></div></div>
+<p class="sec-more"><a class="lnk" href="privacy.html">Datenschutzerklärung lesen</a></p>
+</div></section>
+</div>
+<div data-l="fr">
+<section class="app-hero"><div class="wrap">
+<img class="app-icon" src="assets/img/icon.webp" alt="" width="128" height="128">
+<h1 class="h-hero">Bunniki</h1>
+<p class="lead">Organise les documents et dossiers sources sélectionnés dans un wiki Markdown structuré pour les parcourir, poser des questions et les traduire.</p>
+<div class="cta-row"><a class="btn store-btn" href="https://apps.apple.com/us/app/bunniki/id6763970447">Télécharger dans l’App Store</a><a class="gbtn" href="support.html">Assistance</a></div>
+<p class="plat">iPad · English · 한국어 · 日本語 · Español · Deutsch · Français</p>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">Vos documents, en wiki.</h2>
+<p class="sec-sub">Système wiki propulsé par LLM pour iPadOS. Bunniki transforme les documents et dossiers locaux que vous choisissez en un espace de travail wiki facile à parcourir.</p>
+<div class="gcard feat"><div><h3>Un wiki à partir de vos sources</h3><p>Choisissez des documents et dossiers locaux. Bunniki génère un wiki à parcourir, avec index et historique d’exécution.</p></div><div><h3>Les originaux restent intacts</h3><p>Les fichiers source restent en lecture seule et les emplacements non sélectionnés ne sont jamais analysés. Le wiki généré est enregistré à part, dans la bibliothèque de sortie de votre choix.</p></div><div><h3>Interrogez votre wiki</h3><p>Posez des questions auxquelles le contexte de votre wiki répond, ou passez en mode chatbot pour répondre sans chercher dans le wiki local.</p></div><div><h3>Des wikis en plusieurs langues</h3><p>Créez des wikis multilingues ou traduisez un wiki existant dans une autre langue.</p></div><div><h3>Choisissez votre Provider</h3><p>Utilisez Apple Foundation Models sur l’appareil lorsqu’il est disponible, ou connectez OpenAI API, Codex OAuth ou un endpoint compatible OpenAI. Bunniki demande votre consentement avant d’utiliser un Provider réseau.</p></div><div><h3>Actualiser et lire</h3><p>Actualisez un wiki quand vous le souhaitez et lisez-le dans la vue web du wiki.</p></div></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2 class="h-l center">En bref.</h2>
+<p class="sec-sub">Ce dont Bunniki a besoin et où se trouvent vos données.</p>
+<div class="gcard facts"><div class="row"><strong>Appareil</strong><span>iPad</span></div><div class="row"><strong>Langues de l’app</strong><span>anglais, coréen, japonais, espagnol, allemand, français</span></div><div class="row"><strong>Providers d’IA</strong><span>Apple Foundation Models (sur l’appareil), OpenAI API, Codex OAuth, endpoint compatible OpenAI</span></div><div class="row"><strong>Vos fichiers</strong><span>En lecture seule ; la sortie va dans la bibliothèque de votre choix</span></div><div class="row"><strong>Identifiants</strong><span>Chiffrés sur l’appareil (Apple CryptoKit, AES-GCM)</span></div><div class="row"><strong>Publicité</strong><span>La version iPadOS peut afficher des annonces (Google Mobile Ads SDK)</span></div></div>
+<p class="sec-more"><a class="lnk" href="privacy.html">Lire la politique de confidentialité</a></p>
+</div></section>
+</div>
+</main>
+<div id="lg-foot"></div>
 </body>
 </html>

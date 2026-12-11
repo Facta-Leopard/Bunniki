@@ -1,0 +1,6 @@
+/* Bunniki 색: 기존 사이트 --accent #a4552f 와 앱 아이콘(크림·금빛·분홍)에서 뽑음.
+   --accent #a4552f 흰 바탕 대비 5.4:1, 흰 글자 대비 5.4:1
+   다크 --accent #f2a578 #141618 대비 9.0:1, --on-accent #1a0d07 대비 9.4:1 */
+:root{--accent:#a4552f;--on-accent:#ffffff;--wash-1:#f0c56a;--wash-2:#f4a9b8;--wash-3:#f6d9a8}
+@media (prefers-color-scheme:dark){:root{--accent:#f2a578;--on-accent:#1a0d07;--wash-1:#b8862f;--wash-2:#a85c6e;--wash-3:#8a6a3c}}
+[id]{scroll-margin-top:88px}

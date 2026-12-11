@@ -1,73 +1,140 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bunniki Support</title>
-  <style>
-    :root{color-scheme:light;--bg:#f7f0e8;--paper:#fffdf8;--text:#241914;--muted:#715f52;--line:#eadccf;--accent:#a4552f}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Apple SD Gothic Neo","Helvetica Neue",sans-serif;background:linear-gradient(180deg,#fff7ed 0%,var(--bg) 100%);color:var(--text)}main{max-width:920px;margin:0 auto;padding:48px 20px 72px}article{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:0 18px 54px rgba(83,45,20,.09)}h1{margin:0 0 8px;font-size:clamp(2rem,4vw,2.6rem)}h2{margin:32px 0 12px;font-size:1.18rem}h3{margin:24px 0 8px;font-size:1.05rem}p,li{line-height:1.78}a{color:var(--accent);font-weight:700;text-decoration:none}ul{padding-left:20px}.muted{color:var(--muted)}.nav{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}.badge{display:inline-block;margin-bottom:16px;padding:6px 11px;border-radius:999px;background:#f3e3d3;color:#714326;font-size:.86rem;font-weight:700}.section{border-top:1px solid var(--line);margin-top:34px;padding-top:28px}footer{margin-top:32px;color:var(--muted);font-size:.95rem}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Bunniki Support</title>
+<meta name="description" content="Official support page for Bunniki questions, bug reports, and App Store support requests for iPadOS.">
+<link rel="icon" href="assets/img/icon-64.webp">
+<link rel="stylesheet" href="assets/kit.css?v=3">
+<link rel="stylesheet" href="assets/theme.css?v=3">
+<style>
+.faq{max-width:848px;margin:24px auto 0}
+</style>
+<script src="assets/site.js?v=3"></script>
+<script src="assets/kit.js?v=3"></script>
 </head>
-<body>
-  <main>
-    <article>
-      <div class="badge">Bunniki Support</div>
-      <nav class="nav" aria-label="Document links">
-        <a href="/Bunniki/">Home</a><a href="#english">English</a><a href="#korean">한국어</a><a href="#japanese">日本語</a><a href="#spanish">Español</a><a href="#german">Deutsch</a><a href="#french">Français</a><a href="/Bunniki/privacy.html">Privacy Policy</a>
-      </nav>
-      <h1>Bunniki Support</h1>
-      <p class="muted">Official support page for Bunniki questions, bug reports, and App Store support requests for iPadOS.</p>
-
-      <section id="english">
-        <h2>English</h2>
-        <p>Email: shteosis@gmail.com</p>
-        <h3>Helpful Information to Include</h3>
-        <ul><li>Device type, operating system version, and Bunniki app version</li><li>Provider used, if any</li><li>Failed action: wiki generation, wiki translation, query, source linking, Provider setup, and so on</li><li>App language and output language selected in Bunniki</li><li>Expected behavior, actual behavior, and whether it occurred on iPad, simulator, TestFlight, or App Store build</li><li>Error messages or screenshots with private or sensitive source text removed</li></ul>
-        <h3>Support Scope</h3>
-        <p>Installation, source attachment, output library setup, wiki generation, wiki refresh, multilingual wiki creation, existing wiki translation, wiki-based query, Chatbot Mode, web wiki view, Provider connection issues, iPadOS advertising display questions, and App Store review follow-up.</p>
-        <p>Support is provided on a best-effort basis. Please avoid sending sensitive personal data or source documents unless they are strictly needed to reproduce a problem.</p>
-      </section>
-
-      <section id="korean" class="section" lang="ko">
-        <h2>한국어</h2>
-        <p>이메일: shteosis@gmail.com</p>
-        <h3>문의 시 포함하면 좋은 정보</h3>
-        <ul><li>기기 종류, 운영체제 버전, Bunniki 앱 버전</li><li>사용한 Provider 종류</li><li>문제가 발생한 작업: 위키 생성, 위키 번역, 질의, 소스 연결, Provider 설정 등</li><li>Bunniki에서 선택한 앱 언어와 출력 언어</li><li>기대한 동작, 실제 동작, iPad/시뮬레이터/TestFlight/App Store 빌드 중 어디에서 발생했는지</li><li>개인정보나 민감한 원문을 제외한 오류 메시지 또는 스크린샷</li></ul>
-        <h3>지원 범위</h3>
-        <p>설치, 소스 연결, 출력 라이브러리 설정, 위키 생성, 위키 갱신, 다국어 위키 생성, 기존 위키 번역, 위키 기반 질의, 챗봇 모드, 웹 위키 보기, Provider 연결 문제, iPadOS 광고 표시 문의, App Store 심사 후속 문의를 지원합니다.</p>
-        <p>지원은 가능한 범위에서 제공됩니다. 문제 재현에 꼭 필요하지 않다면 민감한 개인정보나 원문 문서는 보내지 않는 것을 권장합니다.</p>
-      </section>
-
-      <section id="japanese" class="section" lang="ja">
-        <h2>日本語</h2>
-        <p>メール: shteosis@gmail.com</p>
-        <p>お問い合わせには、デバイス、OS、アプリのバージョン、使用した Provider、問題が起きた操作、Bunniki のアプリ言語と出力言語、期待した動作と実際の動作、発生環境、個人情報や機密の原文を除いたエラーやスクリーンショットを含めてください。</p>
-        <p>サポート範囲には、インストール、ソース追加、出力ライブラリ設定、ウィキ生成、更新、多言語ウィキ作成、既存ウィキ翻訳、ウィキベースの質問、チャットボットモード、Web ウィキ表示、Provider 接続、iPadOS 広告表示、App Store レビュー関連の確認が含まれます。</p>
-      </section>
-
-      <section id="spanish" class="section" lang="es">
-        <h2>Español</h2>
-        <p>Email: shteosis@gmail.com</p>
-        <p>Incluye el dispositivo, versión del sistema, versión de Bunniki, Provider usado, acción que falló, idioma de la app e idioma de salida, comportamiento esperado y real, entorno donde ocurrió y errores o capturas sin texto privado o sensible.</p>
-        <p>El soporte cubre instalación, fuentes, biblioteca de salida, generación y actualización de wiki, creación multilingüe, traducción de wikis existentes, consultas basadas en wiki, modo chatbot, vista web, conexión de Providers, anuncios en iPadOS y seguimiento de revisión de App Store.</p>
-      </section>
-
-      <section id="german" class="section" lang="de">
-        <h2>Deutsch</h2>
-        <p>E-Mail: shteosis@gmail.com</p>
-        <p>Bitte nennen Sie Gerät, Betriebssystemversion, Bunniki-Version, verwendeten Provider, fehlgeschlagenen Vorgang, App-Sprache und Ausgabesprache, erwartetes und tatsächliches Verhalten, Umgebung sowie Fehlermeldungen oder Screenshots ohne private oder sensible Quelltexte.</p>
-        <p>Der Support umfasst Installation, Quellen, Ausgabebibliothek, Wiki-Erstellung und Aktualisierung, mehrsprachige Wikis, Übersetzung bestehender Wikis, wiki-basierte Abfragen, Chatbot-Modus, Web-Wiki-Ansicht, Provider-Verbindungen, Anzeigen unter iPadOS und App-Store-Prüfungsfragen.</p>
-      </section>
-
-      <section id="french" class="section" lang="fr">
-        <h2>Français</h2>
-        <p>E-mail : shteosis@gmail.com</p>
-        <p>Indiquez l'appareil, la version du système, la version de Bunniki, le Provider utilisé, l'action qui a échoué, la langue de l'app et la langue de sortie, le comportement attendu et réel, l'environnement, ainsi que les erreurs ou captures sans texte privé ou sensible.</p>
-        <p>Le support couvre l'installation, les sources, la bibliothèque de sortie, la génération et l'actualisation de wiki, la création multilingue, la traduction de wikis existants, les questions basées sur le wiki, le mode chatbot, la vue web, les connexions Provider, les annonces sur iPadOS et le suivi App Store.</p>
-      </section>
-
-      <footer>Bunniki by Facta_Leopard</footer>
-    </article>
-  </main>
+<body data-page="support">
+<div id="lg-nav"></div>
+<main id="top">
+<div class="wrap">
+<div data-l="en">
+<header class="page-head"><h1 class="h-l">Bunniki Support</h1><p class="lead">Official support page for Bunniki questions, bug reports, and App Store support requests for iPadOS.</p></header>
+<div class="gcard contact" id="contact-en">
+<h2 class="h-s">Email the developer</h2>
+<div class="cta-row"><a class="btn" href="mailto:shteosis@gmail.com?subject=Bunniki%20Support">shteosis@gmail.com</a></div>
+<p class="note">Support is provided on a best-effort basis.</p>
+</div>
+<section class="sec-tight">
+<h2 class="h-m center">Before you write</h2>
+<div class="faq">
+<details class="gcard acc" open><summary>What should I include?</summary><div class="acc-body"><ul><li>Device type, operating system version, and Bunniki app version</li><li>Provider used, if any</li><li>Failed action: wiki generation, wiki translation, query, source linking, Provider setup, and so on</li><li>App language and output language selected in Bunniki</li><li>Expected behavior, actual behavior, and whether it occurred on iPad, simulator, TestFlight, or App Store build</li><li>Error messages or screenshots with private or sensitive source text removed</li></ul></div></details>
+<details class="gcard acc"><summary>What does support cover?</summary><div class="acc-body"><p>Installation, source attachment, output library setup, wiki generation, wiki refresh, multilingual wiki creation, existing wiki translation, wiki-based query, Chatbot Mode, web wiki view, Provider connection issues, iPadOS advertising display questions, and App Store review follow-up.</p></div></details>
+<details class="gcard acc"><summary>Should I send my documents?</summary><div class="acc-body"><p>Please avoid sending sensitive personal data or source documents unless they are strictly needed to reproduce a problem. Remove private or sensitive source text from error messages and screenshots.</p></div></details>
+<details class="gcard acc"><summary>Which data goes to an AI Provider?</summary><div class="acc-body"><p>Only when you choose a network Provider (OpenAI API, Codex OAuth or an OpenAI-compatible endpoint) and give consent. Apple Foundation Models uses on-device models when available.</p><p><a class="lnk" href="privacy.html#third-en">See the details</a></p></div></details>
+<details class="gcard acc"><summary>Does the app show ads?</summary><div class="acc-body"><p>The iPadOS version may display ads using the Google Mobile Ads SDK. Your documents, wikis and questions are not used for advertising.</p><p><a class="lnk" href="privacy.html#ads-en">Advertising and privacy</a></p></div></details>
+</div>
+<p class="sec-more">See the <a class="lnk" href="privacy.html">Privacy Policy</a> for how data is handled.</p>
+</section>
+</div>
+<div data-l="ko">
+<header class="page-head"><h1 class="h-l">Bunniki 지원</h1><p class="lead">Bunniki 문의, 버그 제보, iPadOS용 App Store 지원 요청을 위한 공식 지원 페이지입니다.</p></header>
+<div class="gcard contact" id="contact-ko">
+<h2 class="h-s">개발자에게 이메일 보내기</h2>
+<div class="cta-row"><a class="btn" href="mailto:shteosis@gmail.com?subject=Bunniki%20Support">shteosis@gmail.com</a></div>
+<p class="note">지원은 가능한 범위에서 제공됩니다.</p>
+</div>
+<section class="sec-tight">
+<h2 class="h-m center">문의하기 전에</h2>
+<div class="faq">
+<details class="gcard acc" open><summary>무엇을 함께 보내면 좋을까요?</summary><div class="acc-body"><ul><li>기기 종류, 운영체제 버전, Bunniki 앱 버전</li><li>사용한 Provider 종류</li><li>문제가 발생한 작업: 위키 생성, 위키 번역, 질의, 소스 연결, Provider 설정 등</li><li>Bunniki에서 선택한 앱 언어와 출력 언어</li><li>기대한 동작, 실제 동작, iPad/시뮬레이터/TestFlight/App Store 빌드 중 어디에서 발생했는지</li><li>개인정보나 민감한 원문을 제외한 오류 메시지 또는 스크린샷</li></ul></div></details>
+<details class="gcard acc"><summary>지원 범위는 어디까지인가요?</summary><div class="acc-body"><p>설치, 소스 연결, 출력 라이브러리 설정, 위키 생성, 위키 갱신, 다국어 위키 생성, 기존 위키 번역, 위키 기반 질의, 챗봇 모드, 웹 위키 보기, Provider 연결 문제, iPadOS 광고 표시 문의, App Store 심사 후속 문의를 지원합니다.</p></div></details>
+<details class="gcard acc"><summary>문서를 보내야 하나요?</summary><div class="acc-body"><p>문제 재현에 꼭 필요하지 않다면 민감한 개인정보나 원문 문서는 보내지 않는 것을 권장합니다. 오류 메시지와 스크린샷에서도 개인정보나 민감한 원문은 가려 주세요.</p></div></details>
+<details class="gcard acc"><summary>어떤 데이터가 AI Provider로 가나요?</summary><div class="acc-body"><p>네트워크 Provider(OpenAI API, Codex OAuth, OpenAI 호환 endpoint)를 고르고 동의한 경우에만 전송됩니다. Apple Foundation Models는 사용 가능한 경우 기기 안의 모델을 씁니다.</p><p><a class="lnk" href="privacy.html#third-ko">자세히 보기</a></p></div></details>
+<details class="gcard acc"><summary>앱에 광고가 나오나요?</summary><div class="acc-body"><p>iPadOS 버전은 Google Mobile Ads SDK로 광고를 표시할 수 있습니다. 문서, 위키, 질의 내용은 광고에 쓰지 않습니다.</p><p><a class="lnk" href="privacy.html#ads-ko">광고와 개인정보</a></p></div></details>
+</div>
+<p class="sec-more">데이터 처리 방식은 <a class="lnk" href="privacy.html">개인정보처리방침</a>에서 확인하세요.</p>
+</section>
+</div>
+<div data-l="ja">
+<header class="page-head"><h1 class="h-l">Bunniki サポート</h1><p class="lead">Bunniki に関する質問、不具合の報告、iPadOS 版の App Store サポート依頼のための公式サポートページです。</p></header>
+<div class="gcard contact" id="contact-ja">
+<h2 class="h-s">開発者にメールする</h2>
+<div class="cta-row"><a class="btn" href="mailto:shteosis@gmail.com?subject=Bunniki%20Support">shteosis@gmail.com</a></div>
+<p class="note">サポートは可能な範囲で提供します。</p>
+</div>
+<section class="sec-tight">
+<h2 class="h-m center">お問い合わせの前に</h2>
+<div class="faq">
+<details class="gcard acc" open><summary>何を書けばよいですか？</summary><div class="acc-body"><ul><li>デバイスの種類、OS のバージョン、Bunniki のバージョン</li><li>使用した Provider（ある場合）</li><li>問題が起きた操作：Wiki 生成、Wiki 翻訳、質問、ソースの追加、Provider 設定など</li><li>Bunniki で選んだアプリの言語と出力言語</li><li>期待した動作と実際の動作、発生環境（iPad、シミュレータ、TestFlight、App Store 版）</li><li>個人情報や機密の原文を除いたエラーメッセージやスクリーンショット</li></ul></div></details>
+<details class="gcard acc"><summary>サポートの範囲は？</summary><div class="acc-body"><p>インストール、ソースの追加、出力ライブラリの設定、Wiki の生成と更新、多言語 Wiki の作成、既存 Wiki の翻訳、Wiki ベースの質問、チャットボットモード、Web Wiki 表示、Provider の接続、iPadOS の広告表示、App Store 審査関連の確認が含まれます。</p></div></details>
+<details class="gcard acc"><summary>文書を送る必要はありますか？</summary><div class="acc-body"><p>問題の再現にどうしても必要な場合を除き、機微な個人情報や元の文書は送らないでください。エラーメッセージやスクリーンショットからも、個人情報や機密の原文を取り除いてください。</p></div></details>
+<details class="gcard acc"><summary>どのデータが AI Provider に送られますか？</summary><div class="acc-body"><p>ネットワーク Provider（OpenAI API、Codex OAuth、OpenAI 互換エンドポイント）を選び、同意した場合にのみ送信されます。Apple Foundation Models は利用可能な場合デバイス上のモデルを使います。</p><p><a class="lnk" href="privacy.html#japanese">詳しく見る</a></p></div></details>
+<details class="gcard acc"><summary>アプリに広告は表示されますか？</summary><div class="acc-body"><p>iPadOS 版は Google Mobile Ads SDK で広告を表示する場合があります。文書、Wiki、質問の内容は広告に使いません。</p><p><a class="lnk" href="privacy.html#japanese">広告とプライバシー</a></p></div></details>
+</div>
+<p class="sec-more">データの扱いについては<a class="lnk" href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+</section>
+</div>
+<div data-l="es">
+<header class="page-head"><h1 class="h-l">Soporte de Bunniki</h1><p class="lead">Página oficial de soporte para preguntas sobre Bunniki, informes de errores y solicitudes de soporte del App Store para iPadOS.</p></header>
+<div class="gcard contact" id="contact-es">
+<h2 class="h-s">Escribe al desarrollador</h2>
+<div class="cta-row"><a class="btn" href="mailto:shteosis@gmail.com?subject=Bunniki%20Support">shteosis@gmail.com</a></div>
+<p class="note">El soporte se ofrece en la medida de lo posible.</p>
+</div>
+<section class="sec-tight">
+<h2 class="h-m center">Antes de escribir</h2>
+<div class="faq">
+<details class="gcard acc" open><summary>¿Qué debo incluir?</summary><div class="acc-body"><ul><li>Tipo de dispositivo, versión del sistema y versión de Bunniki</li><li>Provider usado, si lo hay</li><li>Acción que falló: generación de wiki, traducción de wiki, consulta, vinculación de fuentes, configuración del Provider, etc.</li><li>Idioma de la app e idioma de salida elegidos en Bunniki</li><li>Comportamiento esperado y real, y si ocurrió en iPad, simulador, TestFlight o la versión del App Store</li><li>Mensajes de error o capturas sin texto privado o sensible</li></ul></div></details>
+<details class="gcard acc"><summary>¿Qué cubre el soporte?</summary><div class="acc-body"><p>Instalación, fuentes, biblioteca de salida, generación y actualización de wiki, creación multilingüe, traducción de wikis existentes, consultas basadas en la wiki, modo chatbot, vista web de la wiki, conexión de Providers, anuncios en iPadOS y seguimiento de la revisión del App Store.</p></div></details>
+<details class="gcard acc"><summary>¿Debo enviar mis documentos?</summary><div class="acc-body"><p>Evita enviar datos personales sensibles o documentos fuente salvo que sean estrictamente necesarios para reproducir un problema. Quita también el texto privado o sensible de los mensajes de error y capturas.</p></div></details>
+<details class="gcard acc"><summary>¿Qué datos van a un Provider de IA?</summary><div class="acc-body"><p>Solo cuando eliges un Provider de red (OpenAI API, Codex OAuth o un endpoint compatible con OpenAI) y das tu consentimiento. Apple Foundation Models usa modelos en el dispositivo cuando están disponibles.</p><p><a class="lnk" href="privacy.html#spanish">Ver los detalles</a></p></div></details>
+<details class="gcard acc"><summary>¿La app muestra anuncios?</summary><div class="acc-body"><p>La versión para iPadOS puede mostrar anuncios con Google Mobile Ads SDK. Tus documentos, wikis y preguntas no se usan para publicidad.</p><p><a class="lnk" href="privacy.html#spanish">Publicidad y privacidad</a></p></div></details>
+</div>
+<p class="sec-more">Consulta la <a class="lnk" href="privacy.html">política de privacidad</a> para saber cómo se tratan los datos.</p>
+</section>
+</div>
+<div data-l="de">
+<header class="page-head"><h1 class="h-l">Bunniki-Support</h1><p class="lead">Offizielle Support-Seite für Fragen zu Bunniki, Fehlermeldungen und App-Store-Supportanfragen für iPadOS.</p></header>
+<div class="gcard contact" id="contact-de">
+<h2 class="h-s">E-Mail an den Entwickler</h2>
+<div class="cta-row"><a class="btn" href="mailto:shteosis@gmail.com?subject=Bunniki%20Support">shteosis@gmail.com</a></div>
+<p class="note">Der Support erfolgt nach bestem Bemühen.</p>
+</div>
+<section class="sec-tight">
+<h2 class="h-m center">Bevor Sie schreiben</h2>
+<div class="faq">
+<details class="gcard acc" open><summary>Was sollte ich angeben?</summary><div class="acc-body"><ul><li>Gerätetyp, Betriebssystemversion und Bunniki-Version</li><li>Verwendeter Provider, falls vorhanden</li><li>Fehlgeschlagener Vorgang: Wiki-Erstellung, Wiki-Übersetzung, Abfrage, Quellverknüpfung, Provider-Einrichtung usw.</li><li>In Bunniki gewählte App-Sprache und Ausgabesprache</li><li>Erwartetes und tatsächliches Verhalten und ob es auf dem iPad, im Simulator, in TestFlight oder im App-Store-Build auftrat</li><li>Fehlermeldungen oder Screenshots ohne private oder sensible Quelltexte</li></ul></div></details>
+<details class="gcard acc"><summary>Was umfasst der Support?</summary><div class="acc-body"><p>Installation, Quellen, Ausgabebibliothek, Wiki-Erstellung und -Aktualisierung, mehrsprachige Wikis, Übersetzung bestehender Wikis, wiki-basierte Abfragen, Chatbot-Modus, Web-Wiki-Ansicht, Provider-Verbindungen, Anzeigen unter iPadOS und Fragen zur App-Store-Prüfung.</p></div></details>
+<details class="gcard acc"><summary>Soll ich meine Dokumente senden?</summary><div class="acc-body"><p>Bitte senden Sie keine sensiblen personenbezogenen Daten oder Quelldokumente, es sei denn, sie sind zur Reproduktion eines Problems unbedingt nötig. Entfernen Sie private oder sensible Quelltexte auch aus Fehlermeldungen und Screenshots.</p></div></details>
+<details class="gcard acc"><summary>Welche Daten gehen an einen KI-Provider?</summary><div class="acc-body"><p>Nur wenn Sie einen Netzwerk-Provider (OpenAI API, Codex OAuth oder einen OpenAI-kompatiblen Endpunkt) wählen und einwilligen. Apple Foundation Models nutzt, sofern verfügbar, Modelle auf dem Gerät.</p><p><a class="lnk" href="privacy.html#german">Details ansehen</a></p></div></details>
+<details class="gcard acc"><summary>Zeigt die App Werbung?</summary><div class="acc-body"><p>Die iPadOS-Version kann mit dem Google Mobile Ads SDK Anzeigen zeigen. Ihre Dokumente, Wikis und Fragen werden nicht für Werbung verwendet.</p><p><a class="lnk" href="privacy.html#german">Werbung und Datenschutz</a></p></div></details>
+</div>
+<p class="sec-more">Wie Daten verarbeitet werden, steht in der <a class="lnk" href="privacy.html">Datenschutzerklärung</a>.</p>
+</section>
+</div>
+<div data-l="fr">
+<header class="page-head"><h1 class="h-l">Assistance Bunniki</h1><p class="lead">Page d’assistance officielle pour les questions sur Bunniki, les rapports de bugs et les demandes d’assistance App Store pour iPadOS.</p></header>
+<div class="gcard contact" id="contact-fr">
+<h2 class="h-s">Écrire au développeur</h2>
+<div class="cta-row"><a class="btn" href="mailto:shteosis@gmail.com?subject=Bunniki%20Support">shteosis@gmail.com</a></div>
+<p class="note">L’assistance est fournie dans la mesure du possible.</p>
+</div>
+<section class="sec-tight">
+<h2 class="h-m center">Avant d’écrire</h2>
+<div class="faq">
+<details class="gcard acc" open><summary>Que dois-je indiquer ?</summary><div class="acc-body"><ul><li>Type d’appareil, version du système et version de Bunniki</li><li>Provider utilisé, le cas échéant</li><li>Action qui a échoué : génération de wiki, traduction de wiki, question, liaison de sources, configuration du Provider, etc.</li><li>Langue de l’app et langue de sortie choisies dans Bunniki</li><li>Comportement attendu et réel, et s’il s’est produit sur iPad, simulateur, TestFlight ou la version App Store</li><li>Messages d’erreur ou captures sans texte privé ou sensible</li></ul></div></details>
+<details class="gcard acc"><summary>Que couvre l’assistance ?</summary><div class="acc-body"><p>L’installation, les sources, la bibliothèque de sortie, la génération et l’actualisation de wiki, la création multilingue, la traduction de wikis existants, les questions basées sur le wiki, le mode chatbot, la vue web du wiki, les connexions Provider, les annonces sur iPadOS et le suivi de la vérification App Store.</p></div></details>
+<details class="gcard acc"><summary>Dois-je envoyer mes documents ?</summary><div class="acc-body"><p>Évitez d’envoyer des données personnelles sensibles ou des documents source, sauf s’ils sont strictement nécessaires pour reproduire un problème. Retirez aussi le texte privé ou sensible des messages d’erreur et des captures.</p></div></details>
+<details class="gcard acc"><summary>Quelles données vont à un Provider d’IA ?</summary><div class="acc-body"><p>Seulement si vous choisissez un Provider réseau (OpenAI API, Codex OAuth ou un endpoint compatible OpenAI) et donnez votre consentement. Apple Foundation Models utilise des modèles sur l’appareil lorsqu’ils sont disponibles.</p><p><a class="lnk" href="privacy.html#french">Voir le détail</a></p></div></details>
+<details class="gcard acc"><summary>L’app affiche-t-elle des annonces ?</summary><div class="acc-body"><p>La version iPadOS peut afficher des annonces avec Google Mobile Ads SDK. Vos documents, wikis et questions ne servent pas à la publicité.</p><p><a class="lnk" href="privacy.html#french">Publicité et confidentialité</a></p></div></details>
+</div>
+<p class="sec-more">Consultez la <a class="lnk" href="privacy.html">politique de confidentialité</a> pour savoir comment les données sont traitées.</p>
+</section>
+</div>
+</div>
+</main>
+<div id="lg-foot"></div>
 </body>
 </html>
